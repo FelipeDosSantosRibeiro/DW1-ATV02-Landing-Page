@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Pizza</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="alert alert-danger alert-dismissible fade show text-center m-0 border-0 rounded-0 aleta" role="alert" style="z-index: 00; position: relative;">
+        <strong>Super Promoção:</strong> Peça 2 pizzas grandes e ganhe um refrigerante de 2L!
+        <button type="button" class= "btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+    <header class="main-header">
+        <div class="logo">
+            <h1>Bella Pizza</h1>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>A verdadeira Pizza Artesanal</h2>
+        <p class="fs-5">Ingredientes frescos e assados no forno a lenha.</p>
+        <div class="hero-btn-container">
+            <span class="promo-badge">Oferta!</span>
+            <a href="#cardapio" class="btn btn-danger btn-lg px-5 font-weight-bold">Peça agora</a>
+        </div>
+    </section>
+
+    <section id="cardapio">
+        <h2 class="section-title">Nosso Cardápio</h2>
+        <div class="cardapio-container">
+            <div class="pizza-card">
+                <h3>Margherita</h3>
+                <p>Molho de tomate artesanal, muçarela de búfala, manjericão fresco e azeite extravirgem.</p>
+            </div>
+            <div class="pizza-card">
+                <h3>Calabresa</h3>
+                <p>Molho de tomate, muçarela premium, calabresa defumada especial e cebola roxa.</p>
+            </div>
+            <div class="pizza-card">
+                <h3>Quatro Queijos</h3>
+                <p>Combinação perfeita de muçarela, provolone, gorgonzola e catupiry original.</p>
+            </div>
+            <div class="pizza-card">
+                <h3>Frango com Catupiry</h3>
+                <p>Frango desfiado temperado, coberto com o legítimo Catupiry e salpicado com milho.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="bg-light">
+        <div class="sobre-container">
+            <div class="sobre-img">
+                <img src="img/vecteezy_freshly-pizza-from-brick-oven-ai-generated_30353586.jpg" alt="Preparação da pizza">
+            </div>
+            <div class="sobre-texto">
+                <h2 class="mb-4 fw-bold">Tradição desde 1998</h2>
+                <p>Na Bella Pizza, nós acreditamos que fazer pizza é uma arte. Fundada por imigrantes italianos, nossa pizzaria mantém viva a receita tradicional da massa de longa fermentação, aberta manualmente e assada em forno a lenha a mais de 400 graus.</p>
+                <p>Trabalhamos exclusivamente com insumos selecionados, desde a farinha italiana tipo 00 até os tomates pelados do monte Vesúvio.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2 class="section-title">Fale Conosco</h2>
+        <div class="contato-container">
+            
+            <div class="info-bloco">
+                <h4 class="mb-3 text-danger">Informações</h4>
+                <p><strong>Endereço:</strong> Av. das Pizzas, 123 - Bairro Gourmet</p>
+                <p><strong>Telefone:</strong> (11) 98765-4321</p>
+                <p><strong>Horário:</strong> Terça a Domingo, das 18h às 23h30</p>
+            </div>
+
+            <div class="form-bloco">
+                <h4 class="mb-3 text-danger">Envie uma Mensagem</h4>
+                <form id="formContato">
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Nome</label>
+                        <input type="text" class="form-control" id="nome" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input type="email" class="form-control" id="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensagem" class="form-label">Mensagem</label>
+                        <textarea class="form-control" id="mensagem" rows="3" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-outline-danger w-100">Enviar Mensagem</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p class="m-0">&copy; 2026 Bella Pizza. Todos os direitos reservados.</p>
+    </footer>
+
+    <div class="modal fade" id="sucessoModal" tabindex="-1" aria-labelledby="sucessoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="sucessoModalLabel">Sucesso!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center py-4">
+                    <p class="fs-5 m-0">Obrigado pelo contato! Sua mensagem foi enviada com sucesso e responderemos em breve.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.getElementById('formContato').addEventListener('submit', function(event) {
+            event.preventDefault();
+            var meuModal = new bootstrap.Modal(document.getElementById('sucessoModal'));
+            meuModal.show();
+            this.reset();
+        });
+    </script>
+</body>
+</html>
